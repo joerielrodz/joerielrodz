@@ -4,7 +4,7 @@ I'm an IT student at the University of Puerto Rico at Bayamón, working toward g
 
 ## What I'm building
 
-**Student Manager** is a Python command-line app that stores student records in SQLite. I started with a menu for adding and listing records. The latest version lets you search by name or major, so a search for `science` finds students in Computer Science.
+**[Student Manager](https://github.com/joerielrodz/student-manager)** is a Python command-line app that stores student records in SQLite. I started with a menu for adding and listing records. The latest version lets you search by name or major, so a search for `science` finds students in Computer Science.
 
 I use fictional records for testing. Five automated tests cover adding records, searching, invalid input, an empty directory and searches with no matches.
 
