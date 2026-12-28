@@ -4,11 +4,11 @@ I'm an IT student at the University of Puerto Rico at Bayamón, working toward g
 
 ## What I'm building
 
-**Student Manager** is a Python command-line app for managing student records. I'm building it one feature at a time and using Git to track each change.
+**Student Manager** is a Python command-line app that stores student records in SQLite. I started with a menu for adding and listing records. The latest version lets you search by name or major, so a search for `science` finds students in Computer Science.
 
-- **Current version** — Displays a menu for adding, removing, searching for and updating students.
-- **Next step** — Make the menu respond to user input and handle invalid choices.
-- **Planned** — Store records in SQLite so they stay available between sessions.
+I use fictional records for testing. Five automated tests cover adding records, searching, invalid input, an empty directory and searches with no matches.
+
+**Next up** — Edit students by ID and ask for confirmation before deleting a record.
 
 ## What I'm learning
 
